@@ -1,0 +1,74 @@
+<resources>
+    <!-- Title -->
+    <string name="title_tagline">接住糖果，躲开讨厌的东西。</string>
+    <string name="title_lets_party">开派对！</string>
+
+    <!-- Party card and shelf -->
+    <string name="party_number">派对 %1$d</string>
+    <string name="party_pinata_desc">派对 %1$d 的皮纳塔</string>
+    <string name="card_goal">目标：%1$d 甜度</string>
+    <string name="card_seconds">%1$d 秒</string>
+    <string name="card_start">开始</string>
+    <string name="shelf_next">下一个</string>
+    <string name="shelf_locked">未解锁</string>
+
+    <!-- In play -->
+    <string name="hint_catch">接住糖果！\n躲开讨厌的东西。</string>
+    <string name="countdown_go">冲！</string>
+    <string name="hud_pause">暂停</string>
+    <string name="hud_resume">继续</string>
+    <string name="star_desc">星星</string>
+
+    <!-- Signs -->
+    <string name="sign_points">+%1$d</string>
+    <string name="sign_golden">金糖！+%1$d</string>
+    <string name="sign_sugar_rush">糖分爆发！x2</string>
+    <string name="sign_sprout">呃，青菜！−%1$d</string>
+    <string name="sign_spider">哎呀！−%1$d</string>
+    <string name="sign_whoopee">糟糕！−%1$d</string>
+    <string name="sign_streak">连击 x%1$d！+%2$d</string>
+    <string name="sign_goal">太棒了！达成目标</string>
+    <string name="sign_hurry">还剩 %1$d 秒！</string>
+
+    <!-- Pause -->
+    <string name="pause_title">已暂停</string>
+    <string name="pause_resume">继续</string>
+    <string name="pause_restart">重新开始</string>
+    <string name="pause_quit">结束派对</string>
+
+    <!-- Results -->
+    <string name="complete_title">派对 %1$d 完成！</string>
+    <string name="complete_new_best">新纪录！</string>
+    <string name="stat_best_streak">最佳连击</string>
+    <string name="stat_gold_coins">金币</string>
+    <string name="stat_treats_caught">接住的糖果</string>
+    <string name="result_next_party">下一场派对</string>
+    <string name="result_replay">再玩一次</string>
+    <string name="result_party_card">选择派对</string>
+    <string name="over_title">派对结束！</string>
+    <string name="over_short_before">"好可惜！只差 "</string>
+    <string name="over_short_amount">%1$d 甜度</string>
+    <string name="over_short_after">。</string>
+    <string name="over_try_again">再试一次</string>
+    <string name="finale_title">你是派对之星！</string>
+    <string name="finale_all_complete">全部 %1$d 场派对已完成</string>
+    <string name="finale_replay">重玩派对</string>
+    <string name="finale_title_screen">返回标题</string>
+
+    <!-- Settings -->
+    <string name="settings_open">设置</string>
+    <string name="settings_title">设置</string>
+    <string name="settings_language">语言</string>
+    <string name="settings_sounds">音效</string>
+    <string name="settings_music">音乐</string>
+    <string name="settings_on">开</string>
+    <string name="settings_off">关</string>
+    <string name="settings_done">完成</string>
+
+    <!-- Exit -->
+    <string name="exit_open">退出</string>
+    <string name="exit_title">要离开派对吗？</string>
+    <string name="exit_body">你的星星已保存。</string>
+    <string name="exit_confirm">退出</string>
+    <string name="exit_cancel">继续玩</string>
+</resources>

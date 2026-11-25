@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 12+ backup and device-transfer rules: the system defaults (progress and settings are
+     small SharedPreferences files). -->
+<data-extraction-rules>
+    <cloud-backup />
+</data-extraction-rules>

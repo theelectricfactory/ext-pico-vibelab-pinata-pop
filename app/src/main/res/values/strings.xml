@@ -1,0 +1,78 @@
+<resources>
+    <string name="app_name">Piñata Pop</string>
+
+    <!-- Title -->
+    <string name="title_tagline">Catch the sweets. Dodge the yucky stuff.</string>
+    <string name="title_lets_party">Let\'s party</string>
+
+    <!-- Party card and shelf -->
+    <string name="party_number">Party %1$d</string>
+    <string name="party_pinata_desc">Party %1$d piñata</string>
+    <string name="card_goal">Goal: %1$d sweetness</string>
+    <string name="card_seconds">%1$d seconds</string>
+    <string name="card_start">Start</string>
+    <string name="shelf_next">Next</string>
+    <string name="shelf_locked">Locked</string>
+
+    <!-- In play -->
+    <string name="hint_catch">Catch the sweets!\nDodge the yucky stuff.</string>
+    <string name="countdown_go">Go!</string>
+    <string name="hud_pause">Pause</string>
+    <string name="hud_resume">Resume</string>
+    <string name="star_desc">star</string>
+
+    <!-- Signs -->
+    <string name="sign_points">+%1$d</string>
+    <string name="sign_golden">Golden! +%1$d</string>
+    <string name="sign_sugar_rush">Sugar rush! x2</string>
+    <string name="sign_sprout">Ew, a sprout! −%1$d</string>
+    <string name="sign_spider">Eek! −%1$d</string>
+    <string name="sign_whoopee">Oops! −%1$d</string>
+    <string name="sign_streak">Streak x%1$d! +%2$d</string>
+    <string name="sign_goal">Sweet! Goal reached</string>
+    <string name="sign_hurry">%1$d seconds left!</string>
+
+    <!-- Pause -->
+    <string name="pause_title">Paused</string>
+    <string name="pause_resume">Resume</string>
+    <string name="pause_restart">Restart party</string>
+    <string name="pause_quit">Quit</string>
+
+    <!-- Results -->
+    <string name="complete_title">Party %1$d complete!</string>
+    <string name="complete_new_best">New best!</string>
+    <string name="stat_best_streak">Best streak</string>
+    <string name="stat_gold_coins">Gold coins</string>
+    <string name="stat_treats_caught">Treats caught</string>
+    <string name="result_next_party">Next party</string>
+    <string name="result_replay">Replay</string>
+    <string name="result_party_card">Party card</string>
+    <string name="over_title">Party\'s over!</string>
+    <!-- "So close! Just [N sweetness] short." The middle part is highlighted. The outer parts are
+         quoted: Android trims leading/trailing spaces from an unquoted string. -->
+    <string name="over_short_before">"So close! Just "</string>
+    <string name="over_short_amount">%1$d sweetness</string>
+    <string name="over_short_after">" short."</string>
+    <string name="over_try_again">Try again</string>
+    <string name="finale_title">You\'re the life of the party!</string>
+    <string name="finale_all_complete">All %1$d parties complete</string>
+    <string name="finale_replay">Replay a party</string>
+    <string name="finale_title_screen">Back to the title</string>
+
+    <!-- Settings -->
+    <string name="settings_open">Settings</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_sounds">Sounds</string>
+    <string name="settings_music">Music</string>
+    <string name="settings_on">On</string>
+    <string name="settings_off">Off</string>
+    <string name="settings_done">Done</string>
+
+    <!-- Exit -->
+    <string name="exit_open">Exit</string>
+    <string name="exit_title">Leave the party?</string>
+    <string name="exit_body">Your stars are saved.</string>
+    <string name="exit_confirm">Exit</string>
+    <string name="exit_cancel">Keep playing</string>
+</resources>
