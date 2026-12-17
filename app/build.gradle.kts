@@ -9,7 +9,8 @@ android {
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.pico.theelectricfactory.vibelab.pinatapop"
+        // com.theelectricfactory.vibelab.<project>: the store identifies the app by it, so it never changes.
+        applicationId = "com.theelectricfactory.vibelab.pinatapop"
         minSdk = 35
         targetSdk = 35
         versionCode = 1
